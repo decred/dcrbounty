@@ -20,6 +20,10 @@
     560: 3500
     563: 1500
     566: 4000
+    652: 10000
+    654: 5000
+    658: 500
+    664: 1000
 
 - name: Ramesh Jeyaraman
   reports:
@@ -264,3 +268,20 @@
     icon: img/socials/github.svg
   reports:
     594: 2000
+
+- name: PANAGOT
+  social:
+    link: https://x.com/PANAGOT
+    name: PANAGOT
+    icon: img/socials/x.svg
+  reports:
+    645: 1500
+
+- name: byfor
+  social:
+    link: https://x.com/byfor88
+    name: byfor
+    icon: img/socials/x.svg
+  reports:
+    656: 1000
+    665: 800
